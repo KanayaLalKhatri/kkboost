@@ -8,9 +8,13 @@
     <meta name="author" content="Kanaya Lal">
     <style>
         html, body { width: 100%; height: 100%; margin: 0; padding: 0; overflow: hidden; background: #ffffff; }
+        #loader { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; font-family: -apple-system, "Segoe UI", Roboto, sans-serif; color: #171A35; font-weight: 700; font-size: 18px; }
+        #loader .ring { width: 44px; height: 44px; border-radius: 50%; border: 4px solid #F0ECFF; border-top-color: #7357F6; animation: spin 0.9s linear infinite; }
+        @keyframes spin { to { transform: rotate(360deg); } }
     </style>
     <script type="application/javascript" src="composeApp.js"></script>
 </head>
 <body>
+    <div id="loader"><div class="ring"></div>KK Boost</div>
 </body>
 </html>
